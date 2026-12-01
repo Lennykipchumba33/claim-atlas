@@ -1,0 +1,120 @@
+{
+  "about": "The claim vocabulary. Each family is a rhetorical move a tagline makes, not a market segment: 'autonomy' is claimed by robotics, sales tooling and defence alike. Patterns are regexes matched case-insensitively against the pitch column only. A tagline matching nothing is counted as unclassified, never forced into a bucket.",
+  "version": 1,
+  "families": [
+    {
+      "key": "agents",
+      "label": "Agents / autonomy",
+      "note": "The company sells an actor that does work without a human in the loop. The single most claimed thing in the corpus.",
+      "patterns": ["\\bagents?\\b", "\\bagentic\\b", "\\bautonomous\\b", "\\bautonomy\\b", "\\bco-pilot\\b", "\\bcopilot\\b", "\\bself-driving\\b", "\\bself-driving\\b"]
+    },
+    {
+      "key": "ai_native",
+      "label": "AI-native / AI-first",
+      "note": "A positioning adjective rather than a capability. Claimed in the pitch as a differentiator, which is worth counting precisely because it differentiates nothing.",
+      "patterns": ["\\bai[- ]native\\b", "\\bai[- ]first\\b", "\\bbuilt on ai\\b", "\\bai[- ]powered\\b", "\\bai-driven\\b", "\\bwith ai\\b"]
+    },
+    {
+      "key": "reliability",
+      "label": "Reliability / safety / assurance",
+      "note": "Trust language: the product's value is that something does not fail. Includes evaluation and testing.",
+      "patterns": ["\\breliab\\w*", "\\bsafe\\w*", "\\bguardrails?\\b", "\\bassurance\\b", "\\bverify\\w*", "\\bverification\\b", "\\bevals?\\b", "\\bevaluat\\w*", "\\btest\\w*", "\\bred-?team\\w*", "\\bhallucinat\\w*", "\\bcomplian\\w*", "\\btrust\\w*"]
+    },
+    {
+      "key": "observability",
+      "label": "Observability / monitoring",
+      "note": "The pitch is about seeing what a system did: traces, logs, telemetry, audit.",
+      "patterns": ["\\bobservab\\w*", "\\bmonitor\\w*", "\\btrace\\w*", "\\btelemetry\\b", "\\blogging\\b", "\\baudit\\w*", "\\bvisibility\\b", "\\bdebug\\w*"]
+    },
+    {
+      "key": "data",
+      "label": "Data / datasets",
+      "note": "The pitch sells data, or the collection and cleaning of it, rather than a model or an interface.",
+      "patterns": ["\\bdata\\b", "\\bdatasets?\\b", "\\bdata-\\w+", "\\bknowledge\\b", "\\bcorpus\\b"]
+    },
+    {
+      "key": "infrastructure",
+      "label": "Infrastructure / platform / API",
+      "note": "Sells to builders: a platform, API, runtime, orchestration layer or gateway.",
+      "patterns": ["\\binfrastructure\\b", "\\bplatform\\b", "\\bapi\\b", "\\bruntime\\b", "\\borchestrat\\w*", "\\bgateway\\b", "\\bbackend\\b", "\\bsdk\\b", "\\binference\\b", "\\bserving\\b", "\\bthroughput\\b", "\\blatency\\b", "\\bgpu\\b", "\\bcompute\\b"]
+    },
+    {
+      "key": "workflow",
+      "label": "Workflow / operations automation",
+      "note": "Replaces a process a team runs today: back office, operations, paperwork.",
+      "patterns": ["\\bworkflow\\w*", "\\bautomat\\w*", "\\boperations?\\b", "\\bback office\\b", "\\bprocess(es|ing)?\\b", "\\bpaperwork\\b", "\\bmanual\\b", "\\btasks?\\b"]
+    },
+    {
+      "key": "vertical_ops",
+      "label": "Vertical / industry-specific",
+      "note": "The differentiator claimed is domain knowledge: one industry's rules, forms and vocabulary.",
+      "patterns": ["\\binsurance\\b", "\\bhealth\\w*", "\\bclinic\\w*", "\\bmedical\\b", "\\blegal\\b", "\\bcompliance\\b", "\\bfinanc\\w*", "\\btrading\\b", "\\baccounting\\b", "\\breal estate\\b", "\\bconstruction\\b", "\\bmanufactur\\w*", "\\blogistics\\b", "\\bhealthcare\\b", "\\bpharma\\w*", "\\bclinical\\b"]
+    },
+    {
+      "key": "model_layer",
+      "label": "Models / training",
+      "note": "The pitch is about the model itself: training, fine-tuning, post-training, architecture.",
+      "patterns": ["\\bmodels?\\b", "\\btrain\\w*", "\\bfine-?tun\\w*", "\\bpost-?train\\w*", "\\bpre-?train\\w*", "\\brl\\b", "\\breinforcement\\b", "\\bfoundation model\\b", "\\bfrontier\\b", "\\bllms?\\b", "\\btransformer\\w*", "\\bweights\\b"]
+    },
+    {
+      "key": "research",
+      "label": "Frontier / research",
+      "note": "Claims novelty: a new capability, a paper-shaped claim, a research lab.",
+      "patterns": ["\\bfrontier\\b", "\\bresearch\\b", "\\bnovel\\b", "\\bbreakthrough\\b", "\\bstate-of-the-art\\b", "\\bsota\\b", "\\bdiscover\\w*", "\\bscien\\w*"]
+    },
+    {
+      "key": "physical",
+      "label": "Physical world / hardware",
+      "note": "The output acts on matter: robots, sensors, drones, devices, hardware.",
+      "patterns": ["\\brobot\\w*", "\\bhardware\\b", "\\bphysical\\b", "\\bdrones?\\b", "\\bsensors?\\b", "\\bdevices?\\b", "\\bexoskeleton\\w*", "\\bsatellite\\w*", "\\bvehicle\\w*", "\\bcamera\\w*", "\\bwearable\\w*"]
+    },
+    {
+      "key": "world_model",
+      "label": "Simulation / world models",
+      "note": "A model of an environment rather than of a text. Counted separately from 'models' because the claim is different.",
+      "patterns": ["\\bworld model\\w*", "\\bsimulat\\w*", "\\bdigital twin\\w*", "\\bembodied\\b", "\\benvironment\\w*", "\\bsynthetic\\b"]
+    },
+    {
+      "key": "cost",
+      "label": "Cost / efficiency",
+      "note": "The value is cheaper, faster or smaller. The one claim that is measurable by the buyer on day one, and the least made.",
+      "patterns": ["\\bcost\\w*", "\\bcheaper\\b", "\\bcheap\\b", "\\bspend\\b", "\\bsavings?\\b", "\\befficien\\w*", "\\boptimi[sz]\\w*", "\\bfaster\\b", "\\b10x\\b", "\\b\\d+%\\b", "\\breduce\\w*"]
+    },
+    {
+      "key": "developer_tool",
+      "label": "Developer tooling",
+      "note": "The user is an engineer: code, repos, CI, IDE, SDK, CLI.",
+      "patterns": ["\\bdevelopers?\\b", "\\bengineers?\\b", "\\bcode\\b", "\\bcoding\\b", "\\brepos?\\b", "\\bgit\\w*", "\\bide\\b", "\\bcli\\b", "\\bdevops\\b", "\\bci/cd\\b", "\\bship\\w*"]
+    },
+    {
+      "key": "security",
+      "label": "Security / identity / privacy",
+      "note": "The product exists to stop an adversary or protect a secret.",
+      "patterns": ["\\bsecur\\w*", "\\bidentity\\b", "\\bprivacy\\b", "\\bfraud\\b", "\\bthreat\\w*", "\\battack\\w*", "\\bzero-trust\\b", "\\bencrypt\\w*", "\\bauth\\w*"]
+    },
+    {
+      "key": "voice",
+      "label": "Voice / multimodal interface",
+      "note": "The interface is speech, video or image rather than text.",
+      "patterns": ["\\bvoice\\b", "\\bspeech\\b", "\\baudio\\b", "\\bvideo\\b", "\\bimage\\w*", "\\bvision\\b", "\\bmultimodal\\b", "\\bvlms?\\b", "\\bconversation\\w*"]
+    },
+    {
+      "key": "governance",
+      "label": "Governance / policy / regulation",
+      "note": "The pitch is aimed at a regulator, a government or a procurement rule.",
+      "patterns": ["\\bgovernance\\b", "\\bregulat\\w*", "\\bpolicy\\b", "\\bgovernment\\w*", "\\bpublic sector\\b", "\\bsovereign\\w*", "\\bprocure\\w*"]
+    },
+    {
+      "key": "vertical_tools",
+      "label": "Sales / GTM / recruiting",
+      "note": "Revenue-side tooling: outreach, CRM, hiring.",
+      "patterns": ["\\bsales\\b", "\\bgtm\\b", "\\bgo-to-market\\b", "\\brecruit\\w*", "\\bhiring\\b", "\\bcrm\\b", "\\bmarketing\\b", "\\blead\\w*", "\\brevenue\\b"]
+    },
+    {
+      "key": "open_source",
+      "label": "Open source / open weights",
+      "note": "A licence or openness claim, which is a distribution decision rather than a capability.",
+      "patterns": ["\\bopen[- ]source\\w*", "\\bopen[- ]weights?\\b", "\\bself-host\\w*", "\\bon-prem\\w*", "\\bopen source\\b"]
+    }
+  ]
+}

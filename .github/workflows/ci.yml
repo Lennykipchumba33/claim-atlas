@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests
+      - name: Test
+        run: pytest
+      # The published numbers are the deliverable, so CI regenerates the report
+      # from the data and fails if the committed copy has drifted from it.
+      - name: Report matches the data
+        run: python -m atlas.cli report --check
+
+  evaluate:
+    # The headline numbers, printed into the run summary so a reader can see the
+    # claim without opening the repo.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Summarise
+        run: |
+          python -m atlas.cli json > summary.json
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d = json.load(open("summary.json"))
+          print(f"### Claim Atlas — {d['total']} taglines, {d['unclassified']} unclassified\n")
+          print("| family | n | share [95% CI] |")
+          print("|---|---|---|")
+          for f in d["families"][:8]:
+              lo, hi = f["ci"]
+              print(f"| {f['key']} | {f['n']} | {f['share']*100:.1f}% [{lo*100:.1f}, {hi*100:.1f}] |")
+          sig = [b["key"] for b in d["batches"] if b["significant"]]
+          print(f"\n**Batches differ (BH-corrected): {', '.join(sig) or 'no family'}**")
+          PY

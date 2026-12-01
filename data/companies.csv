@@ -1,0 +1,425 @@
+#,Company,What it does,Sector,Batch,Website,Status
+1,6thSense,Nervous System for Physical AI,"AI evaluation, observability & agent reliability",S26,https://6thsense.dev,Active
+2,83 Sciences,AI-native materials discovery powered by unpublished experimental data,"AI evaluation, observability & agent reliability",S26,https://83sciences.ai,Active
+3,Agency Tool Company,"Reliable infrastructure to build, deploy and manage real-world robots.","AI evaluation, observability & agent reliability",S26,https://agencytool.com,Active
+4,Agentcard,let agents buy anything online,"AI evaluation, observability & agent reliability",S26,https://www.agentcard.com,Active
+5,Agnost AI,"We find where AI agents fail, then train better models to run them.","AI evaluation, observability & agent reliability",S26,https://agnost.ai,Active
+6,Alkera AI,Reliable and safe data engineering and data science agents,"AI evaluation, observability & agent reliability",S26,https://alkera.ai,Active
+7,Allia Health,AI-Native Medical Group for Mental Health,"AI evaluation, observability & agent reliability",S26,https://allia.health/,Active
+8,Almanac,Organizing company knowledge,"AI evaluation, observability & agent reliability",S26,https://usealmanac.com,Active
+9,Amorphic Labs,OpenRouter for Agent Tools,"AI evaluation, observability & agent reliability",S26,https://www.agentmuxer.com,Active
+10,Archal,"API sandboxes, built for AI agents","AI evaluation, observability & agent reliability",S26,https://www.archal.ai/,Active
+11,Async,AI agents that run small businesses,"AI evaluation, observability & agent reliability",S26,https://withasync.com,Active
+12,Atlia,The AI-native property management company for short-term rentals,"AI evaluation, observability & agent reliability",S26,https://www.atlia.com,Active
+13,Audun,AI-native debt collection company,"AI evaluation, observability & agent reliability",S26,https://audun.co,Active
+14,"Autoresearch, Inc.",Autoresearch as a service: we solve your hardest measurable problems,"AI evaluation, observability & agent reliability",S26,https://autoresearch.inc,Active
+15,Avoca Systems,The AI operating system for radiology networks,"AI evaluation, observability & agent reliability",S26,https://avocasystems.com,Active
+16,Bernard,AI employees that run home appliance repair companies,"AI evaluation, observability & agent reliability",S26,https://bernardhq.com/,Active
+17,Billow AI Labs,AI-native Accounting Firm that&#39;s killing Deloitte,"AI evaluation, observability & agent reliability",S26,https://thebillow.ai/,Active
+18,Bloomy,AI-native learning for every school,"AI evaluation, observability & agent reliability",S26,https://bloomylearning.com/,Active
+19,Callbook AI,AI collections agency for late stage portfolios,"AI evaluation, observability & agent reliability",S26,https://callbook.ai,Active
+20,Care GP,AI agents to run primary healthcare operations,"AI evaluation, observability & agent reliability",S26,https://caregp.com.au/,Active
+21,CarSignal,The AI Operating System for Auto Shops.,"AI evaluation, observability & agent reliability",S26,https://www.trycarsignal.com,Active
+22,Click,Serverless agents,"AI evaluation, observability & agent reliability",S26,https://www.useclick.ai,Active
+23,CoArena,The biggest crowdsourced benchmark for Computer-Use,"AI evaluation, observability & agent reliability",S26,http://coarena.ai,Active
+24,Codag,"The AI gateway for cheaper, faster, permissioned agents.","AI evaluation, observability & agent reliability",S26,https://codag.ai/,Active
+25,Context.dev,We give AI agents realtime web context via API,"AI evaluation, observability & agent reliability",S26,https://context.dev,Active
+26,Control Seat,AI that runs factories.,"AI evaluation, observability & agent reliability",S26,https://www.controlseat.com,Active
+27,Daqstra,AI-native test infrastructure layer for hardware companies,"AI evaluation, observability & agent reliability",S26,https://www.daqstra.com,Active
+28,Datoric,The secure training data R&amp;D engine for physical AI,"AI evaluation, observability & agent reliability",S26,https://www.datoric.com,Active
+29,Decawork,Training company-specific models that approve AI actions.,"AI evaluation, observability & agent reliability",S26,https://decawork.ai/,Active
+30,DeepReach Inc.,Network for Physical AI Data Business,"AI evaluation, observability & agent reliability",S26,http://www.deepreach.ai,Active
+31,Dialogus,voice AI agents that learn how your company actually works,"AI evaluation, observability & agent reliability",S26,https://www.dialoguslabs.com/,Active
+32,Dipole Labs,AI-controlled optical switching for AI clusters,"AI evaluation, observability & agent reliability",S26,https://dipolelabs.com/,Active
+33,Dock,AI agents that run your business.,"AI evaluation, observability & agent reliability",S26,https://trydock.ai,Active
+34,Donkey,"The AI-native trading company: factory prices, delivered, one number","AI evaluation, observability & agent reliability",S26,https://donkey.trade,Active
+35,EdotEnv,Quant Neolab building self-improving agents from quant data,"AI evaluation, observability & agent reliability",S26,https://edotenv.com,Active
+36,Egoist Machines,"Your personal context, securely portable across every AI app.","AI evaluation, observability & agent reliability",S26,https://ego.ist/,Active
+37,Enact,Real-world RL environments for robotics models,"AI evaluation, observability & agent reliability",S26,https://enact.company,Active
+38,Erinys,We help lawyers start and scale AI-native law firms.,"AI evaluation, observability & agent reliability",S26,https://erinys.ai,Active
+39,Experiential Labs,Open source AI gateway that turns your traffic into better models,"AI evaluation, observability & agent reliability",S26,https://experientiallabs.ai,Active
+40,Fabraix,The world&#39;s frontier hacker of AI agents.,"AI evaluation, observability & agent reliability",S26,https://fabraix.com,Active
+41,Florin,Florin is an AI-native insurance company that runs autonomously,"AI evaluation, observability & agent reliability",S26,https://florin.inc,Active
+42,Hubble,AI-native retrieval engine for medical records,"AI evaluation, observability & agent reliability",S26,https://hubble.ai/,Active
+43,HyperProbe,AI engineer that debugs and fixes production incidents in realtime,"AI evaluation, observability & agent reliability",S26,https://hyperprobe.co,Active
+44,Induction Labs,Building intellectually curious AI,"AI evaluation, observability & agent reliability",S26,https://inductionlabs.com,Active
+45,Inkbox,The identity and communication layer for AI agents,"AI evaluation, observability & agent reliability",S26,https://inkbox.ai,Active
+46,Insurf,The AI-Native Decision Layer for Health Insurance,"AI evaluation, observability & agent reliability",S26,https://www.insurf.io,Active
+47,Isengard Industries Inc,Mass-produced AI strike systems and Counter-UAS,"AI evaluation, observability & agent reliability",S26,http://isengardindustries.com/,Active
+48,Kebra,AI For The Skilled Workforce,"AI evaluation, observability & agent reliability",S26,https://kebra.com,Active
+49,Lamb Labs,Lightning fast chips with hardcoded AI models,"AI evaluation, observability & agent reliability",S26,http://lamb-labs.com,Active
+50,Last Accounting Company,AI-native accounting firm.,"AI evaluation, observability & agent reliability",S26,https://lastaccountingcompany.com/,Active
+51,Levocred AI,AI Workforce for lenders,"AI evaluation, observability & agent reliability",S26,https://levocred.com/,Active
+52,Litmus,Evals for humans,"AI evaluation, observability & agent reliability",S26,https://litmushiring.com/,Active
+53,Locke,The AI-native firm for public influence.,"AI evaluation, observability & agent reliability",S26,https://locke.inc,Active
+54,machine0,AWS for Agents,"AI evaluation, observability & agent reliability",S26,https://machine0.io,Active
+55,Magma,Monetize your agent&#39;s traces.,"AI evaluation, observability & agent reliability",S26,https://magmahq.ai,Active
+56,Marengo,AI-Native Engineering Firm designing Data Centers,"AI evaluation, observability & agent reliability",S26,https://marengox.com,Active
+57,Marker,Platform + FDEs that rebuild enterprises agent-first,"AI evaluation, observability & agent reliability",S26,https://onmarker.com,Active
+58,Mosaic,Defining the frontier of multiplayer AI.,"AI evaluation, observability & agent reliability",S26,https://mosaic.inc,Active
+59,MusicArena,The crowdsourced benchmark for AI-generated music.,"AI evaluation, observability & agent reliability",S26,https://musicarena.io/,Active
+60,OneCLI,AI teammates for your business-critical work.,"AI evaluation, observability & agent reliability",S26,https://onecli.sh,Active
+61,Ooak Data,We turn company data into training data,"AI evaluation, observability & agent reliability",S26,https://ooakdata.com/,Active
+62,OpenTag,Model Agnostic AI coworker in Slack,"AI evaluation, observability & agent reliability",S26,https://www.tryopentag.com/,Active
+63,Operon,Agentic data layer for manufacturing &amp; process industries.,"AI evaluation, observability & agent reliability",S26,https://operonsolutions.com/en,Active
+64,Orchestra,Self-optimizing neocloud that cuts LLM costs by 100x,"AI evaluation, observability & agent reliability",S26,https://orchestra.ai/,Active
+65,Palisade,AI-native sales agents that run marketplaces,"AI evaluation, observability & agent reliability",S26,https://palisade.run,Active
+66,Pango,Agentic OS for e-commerce operations,"AI evaluation, observability & agent reliability",S26,https://pango.ai/,Active
+67,Peer,AI-native freight brokerage,"AI evaluation, observability & agent reliability",S26,https://peer-freight.com,Active
+68,Perceptron ML,We make law firms AI-native.,"AI evaluation, observability & agent reliability",S26,https://perceptronml.com,Active
+69,Pluto,LinkedIn for agents,"AI evaluation, observability & agent reliability",S26,https://talentpluto.com,Active
+70,PRINCEPS,AI-native insurance company for the compute economy,"AI evaluation, observability & agent reliability",S26,https://princeps.dev,Active
+71,ProvenMetal,AI-native electronics manufacturing for the American industrial base,"AI evaluation, observability & agent reliability",S26,https://provenmetal.com,Active
+72,Radley,The AI-native radiology practice,"AI evaluation, observability & agent reliability",S26,https://radley.health/,Active
+73,Rapidfolio,AI-native back-office for banks and fintechs,"AI evaluation, observability & agent reliability",S26,https://rapidfolio.com/,Active
+74,RealPact,AI-native OS for Real Estate Brokerages,"AI evaluation, observability & agent reliability",S26,https://realpact.ai,Active
+75,rekursiv.ai,Scale AI scientists whose own breakthroughs accelerate the next.,"AI evaluation, observability & agent reliability",S26,https://rekursiv.ai,Active
+76,Rex,AI-native BPO for enterprise order-to-cash,"AI evaluation, observability & agent reliability",S26,https://www.rex.inc,Active
+77,Risklytics,AI-Native Insurance for Frontier Tech,"AI evaluation, observability & agent reliability",S26,https://www.risklytics.ai/,Active
+78,Robocurve,Evals for robots,"AI evaluation, observability & agent reliability",S26,https://robocurve.org,Active
+79,screenpipe,Turn your company&#39;s computer work into AI agents.,"AI evaluation, observability & agent reliability",S26,https://screenpipe.com,Active
+80,Sidekick,AI agent that manages manufacturing operations over text,"AI evaluation, observability & agent reliability",S26,https://textsidekick.com/,Active
+81,Snowstone,AI-Driven Value Creation and Margin Expansion for Private Equity,"AI evaluation, observability & agent reliability",S26,https://snowstone.ai,Active
+82,"SpaceFlow Technologies, Inc.",AI-native procurement services for the physical economy,"AI evaluation, observability & agent reliability",S26,https://spaceflow.tech,Active
+83,Standard Machines,Teaching AI to Design Chips,"AI evaluation, observability & agent reliability",S26,https://standardmachines.com,Active
+84,Sunflower,We are building an AI-native telemedicine clinic for addiction. 🌻,"AI evaluation, observability & agent reliability",S26,https://sunflowerclinic.com/,Active
+85,Tenor,Infrastructure for building and scaling AI-native businesses.,"AI evaluation, observability & agent reliability",S26,https://heytenor.com/,Active
+86,Tokenless,We find flaws in RL environments and evals and help you fix them.,"AI evaluation, observability & agent reliability",S26,https://usetokenless.com,Active
+87,TovenAI,AI agents for compliance at institutional trading firms,"AI evaluation, observability & agent reliability",S26,https://toven.ai,Active
+88,Traceforce,CrowdStrike for AI Agents,"AI evaluation, observability & agent reliability",S26,https://www.traceforce.ai,Active
+89,Tracer,Combining open-source AI models for better answers at lower cost,"AI evaluation, observability & agent reliability",S26,https://tracerml.ai,Active
+90,Trope,AI FDE that deploys custom AI agents into ERPs,"AI evaluation, observability & agent reliability",S26,https://trope.ai,Active
+91,Tsenta,AI career agent that finds matching jobs &amp; applies on your behalf,"AI evaluation, observability & agent reliability",S26,https://tsenta.com,Active
+92,Verdant,AI Agents to Make Local Gov Efficient,"AI evaluation, observability & agent reliability",S26,https://www.verdantapp.com/,Active
+93,Vestris,AI native platform for real estate closings,"AI evaluation, observability & agent reliability",S26,https://vestris.ai/,Active
+94,Waybill,Agentic procurement &amp; inventory for deep tech teams.,"AI evaluation, observability & agent reliability",S26,https://www.waybill.to/,Active
+95,Zaplar,Agentic Hotel Operating System,"AI evaluation, observability & agent reliability",S26,https://zaplar.com,Active
+96,/dev/fast,/dev/fast is the AI-native code forge,"AI evaluation, observability & agent reliability",W26,https://dev.fast,Active
+97,10x Science,The AI-native platform for next-generation protein characterization.,"AI evaluation, observability & agent reliability",W26,https://10xscience.com,Active
+98,21st,UI building blocks for the agentic internet,"AI evaluation, observability & agent reliability",W26,https://21st.dev,Active
+99,Agentic Fabriq,The control plane for AI agents.,"AI evaluation, observability & agent reliability",W26,https://www.agenticfabriq.com,Active
+100,Anchorhead,Evals for frontier research agents,"AI evaluation, observability & agent reliability",W26,https://www.anchorhead.ai,Active
+101,ARC Prize Foundation,AI benchmarks that measure general intelligence and inspire new ideas,"AI evaluation, observability & agent reliability",W26,https://arcprize.org/,Active
+102,Avoice,AI-native workspace for AEC,"AI evaluation, observability & agent reliability",W26,https://avoice.co/,Active
+103,BaseFrame,Detect what AI can automate for your team,"AI evaluation, observability & agent reliability",W26,,Active
+104,Beacon Health,AI Employees for Primary Care,"AI evaluation, observability & agent reliability",W26,https://www.beaconhealth.ai/,Active
+105,Burt,AI teammates for logistics,"AI evaluation, observability & agent reliability",W26,https://www.burthq.com/,Active
+106,Canary,Adversarial AI that breaks your AI,"AI evaluation, observability & agent reliability",W26,https://www.runcanary.ai,Active
+107,Cardboard,Agentic video editor,"AI evaluation, observability & agent reliability",W26,https://cardboard.ai,Active
+108,Carrot Labs,AI Cost Management: Track and attribute AI spend across every provider,"AI evaluation, observability & agent reliability",W26,https://superpenguin.ai/,Active
+109,CellType,The agentic drug company. We simulate human biology.,"AI evaluation, observability & agent reliability",W26,https://www.celltype.com,Active
+110,Chamber,The AIOps Agent for ML Teams,"AI evaluation, observability & agent reliability",W26,https://www.usechamber.io,Active
+111,CodeWisp,Anyone can create real games with AI,"AI evaluation, observability & agent reliability",W26,https://codewisp.ai/,Active
+112,Cofia,AI automations that implement themselves,"AI evaluation, observability & agent reliability",W26,https://cofia.ai,Active
+113,Compresr,LLM context compression for better accuracy,"AI evaluation, observability & agent reliability",W26,https://compresr.ai,Active
+114,Congruent,AI native radars for self-driving cars,"AI evaluation, observability & agent reliability",W26,https://congruent.io,Active
+115,Copperlane,Agentic Mortgage Origination,"AI evaluation, observability & agent reliability",W26,https://www.copperlane.ai,Active
+116,Corelayer,AI production engineer for regulated industries,"AI evaluation, observability & agent reliability",W26,https://www.corelayer.com,Active
+117,Docura Health,AI-Native Med-Legal Firm,"AI evaluation, observability & agent reliability",W26,https://docurahealth.com,Active
+118,EigenPal,AI Document Workflows for Enterprises,"AI evaluation, observability & agent reliability",W26,https://www.eigenpal.com/,Active
+119,Emdash,Agentic Development Environment,"AI evaluation, observability & agent reliability",W26,https://emdash.com,Active
+120,Envariant,Interpretability and reasoning infra for foundation models.,"AI evaluation, observability & agent reliability",W26,https://envariant.ai/,Active
+121,Fed10,AI Agents for Government Affairs,"AI evaluation, observability & agent reliability",W26,https://www.fed10.ai,Active
+122,Fenrock AI,AI agents for banks,"AI evaluation, observability & agent reliability",W26,https://fenrock.ai/,Active
+123,Fern,RL environments for robotics companies,"AI evaluation, observability & agent reliability",W26,https://fern.bot,Active
+124,Fixture,An agentic CRM built for Startups,"AI evaluation, observability & agent reliability",W26,https://fixture.ai,Active
+125,FullSeam,AI agents for corporate accounting teams,"AI evaluation, observability & agent reliability",W26,https://fullseam.com,Active
+126,Human Archive,Physical AI data lab,"AI evaluation, observability & agent reliability",W26,https://www.humanarchive.ai/,Active
+127,IncidentFox,"AI SRE agent that triages, coordinates, and fixes production incidents","AI evaluation, observability & agent reliability",W26,https://incidentfox.ai,Active
+128,Lance,AI Agents That Run Hotel Operations.,"AI evaluation, observability & agent reliability",W26,https://www.lance.live,Active
+129,LegalOS,The AI-Native Immigration Law Firm,"AI evaluation, observability & agent reliability",W26,https://www.legalos.ai,Active
+130,Lucent,AI that automatically improves products from user behavior,"AI evaluation, observability & agent reliability",W26,https://lucenthq.com,Active
+131,Luel,Turning everyday words and actions into usable training data.,"AI evaluation, observability & agent reliability",W26,https://luel.ai,Active
+132,MochaCare,Agentic Management Service for Care Organizations,"AI evaluation, observability & agent reliability",W26,https://www.mochacare.com/,Active
+133,Moda,Your agents should never make the same mistake twice.,"AI evaluation, observability & agent reliability",W26,https://moda.dev,Active
+134,Moritz,Global AI-native law firm handling legal work with same-day turnaround,"AI evaluation, observability & agent reliability",W26,http://moritzlegal.com/,Active
+135,One Robot,World models for robot evals and training.,"AI evaluation, observability & agent reliability",W26,https://www.onerobot.io/,Active
+136,Orthogonal,Agentic Payments for APIs,"AI evaluation, observability & agent reliability",W26,https://orthogonal.com,Active
+137,Overdrive Health,AI-Native Medical Billing Services,"AI evaluation, observability & agent reliability",W26,https://overdrive.health,Active
+138,Oximy,Take command of the AI your company already runs on.,"AI evaluation, observability & agent reliability",W26,https://oximy.com,Active
+139,Panta,AI Native Commercial Insurance Brokerage,"AI evaluation, observability & agent reliability",W26,https://pantainsure.com,Active
+140,Perfectly,The AI-native Recruiting OS,"AI evaluation, observability & agent reliability",W26,https://www.perfectly.so/,Active
+141,Piris Labs,The Networking Layer of AI,"AI evaluation, observability & agent reliability",W26,https://pirislabs.io/,Active
+142,Pollen,AI employees trained on your firm&#39;s workflows.,"AI evaluation, observability & agent reliability",W26,https://www.pollen.cx/,Active
+143,Polymath,Simulation environments to train &amp; evaluate long-horizon AI agents,"AI evaluation, observability & agent reliability",W26,https://polymathlabs.ai/,Active
+144,RamAIn,RamAIn - AI Employees with a computer to perform business tasks just…,"AI evaluation, observability & agent reliability",W26,https://ramain.ai,Active
+145,Reframe,"AI-native, hardware procurement marketplace","AI evaluation, observability & agent reliability",W26,http://usereframe.ai,Active
+146,Ressl AI,"Train, eval and build autonomous agents","AI evaluation, observability & agent reliability",W26,https://ressl.ai,Active
+147,Rhizome AI,Agent Platform for Life Sciences,"AI evaluation, observability & agent reliability",W26,https://rhizomeai.com/,Active
+148,Robby,AI agents that grow revenue for home services businesses,"AI evaluation, observability & agent reliability",W26,https://tryrobby.com,Active
+149,Rubric AI,Reasoning and verification infra for AI,"AI evaluation, observability & agent reliability",W26,,Active
+150,Salus,Guardrails to validate your agent&#39;s actions before they execute,"AI evaluation, observability & agent reliability",W26,https://www.usesalus.ai/,Active
+151,Samora AI,Multilingual voice agents that outperform humans,"AI evaluation, observability & agent reliability",W26,https://samora.ai/,Active
+152,Sentrial,Datadog for Agent Reliability,"AI evaluation, observability & agent reliability",W26,https://sentrial.com/,Active
+153,Sila,Agentic Messenger,"AI evaluation, observability & agent reliability",W26,https://silahq.com,Active
+154,Sitefire,Marketing suite for the agentic web,"AI evaluation, observability & agent reliability",W26,https://sitefire.ai,Active
+155,Squid,AI agents for power grid planning 🦑,"AI evaluation, observability & agent reliability",W26,https://squid.energy,Active
+156,Stilta,Agentic AI for intellectual property,"AI evaluation, observability & agent reliability",W26,https://stilta.com,Active
+157,TensorTest,"Evals, RL environments and training data for creative tasks","AI evaluation, observability & agent reliability",W26,https://www.tensortest.com,Active
+158,Terminal Use,AI-native transformation for operations-heavy companies,"AI evaluation, observability & agent reliability",W26,https://www.terminaluse.com/,Active
+159,The Token Company,Compression middleware that improves LLM outputs,"AI evaluation, observability & agent reliability",W26,https://thetokencompany.com,Active
+160,Turnstone,Work with agents that already know you,"AI evaluation, observability & agent reliability",W26,https://myturnstone.ai,Active
+161,Unisson,AI agents that automate B2B software implementation,"AI evaluation, observability & agent reliability",W26,https://www.unisson.ai,Active
+162,Vector Legal,A premier AI-native law firm &amp; legal operating system for Startups.,"AI evaluation, observability & agent reliability",W26,https://vectorlegal.com,Active
+163,Velum Labs,The OS for data quality across any stack,"AI evaluation, observability & agent reliability",W26,https://www.velum-labs.com/,Active
+164,Ventura,AI Workforce for Distributors and Manufacturers,"AI evaluation, observability & agent reliability",W26,https://www.ventura.ai,Active
+165,VOYGR,Real-world place intelligence for AI apps and agents,"AI evaluation, observability & agent reliability",W26,https://voygr.tech,Active
+166,Wideframe,AI coworker for video editors to ship more video faster,"AI evaluation, observability & agent reliability",W26,https://wideframe.com,Active
+167,Zatanna,Turning all software into agent-first APIs,"AI evaluation, observability & agent reliability",W26,https://www.zatanna.ai/,Active
+168,Aerogen Systems,Modernizing Chip Manufacturing Infrastructure,"Developer tools, inference & infrastructure",S26,https://www.aerogensystems.com/,Active
+169,Akon Labs,Databricks for Enterprise Codebases,"Developer tools, inference & infrastructure",S26,https://akonlabs.com,Active
+170,Aktoria Robotics,Human as API for robots,"Developer tools, inference & infrastructure",S26,https://aktoria.com/,Active
+171,Baud,AI chips for ultra-fast training and inference,"Developer tools, inference & infrastructure",S26,https://baudlabs.ai,Active
+172,Bizmark,OpenClaw for manufacturers,"Developer tools, inference & infrastructure",S26,https://bizmark.ai,Active
+173,Caution,Hosting platform for software you can&#39;t afford to have hacked,"Developer tools, inference & infrastructure",S26,https://caution.co,Active
+174,Computable,Derivatives Exchange for Compute,"Developer tools, inference & infrastructure",S26,https://getcomputable.com,Active
+175,Cova,Financial infrastructure for family caregiving,"Developer tools, inference & infrastructure",S26,https://cova.care/,Active
+176,Edviro,AI That Operates Energy Infrastructure,"Developer tools, inference & infrastructure",S26,https://edviroenergy.com,Active
+177,Floracene,"Vibecode + deploy HIPAA-compliant internal tools, no eng team needed","Developer tools, inference & infrastructure",S26,https://www.floracene.com/,Active
+178,Graphify Labs,On-device Knowledge Graph engine for Enterprise Software,"Developer tools, inference & infrastructure",S26,https://www.graphify.com/,Active
+179,Hebbian Robotics,Foundational infrastructure for Physical AI,"Developer tools, inference & infrastructure",S26,https://hebbianrobotics.com/,Active
+180,Hoplite,Effortlessly deploy cloud software factories.,"Developer tools, inference & infrastructure",S26,https://hoplite.sh,Active
+181,IMPACT Drones,Air Defense as a Service for Civilian Infrastructure.,"Developer tools, inference & infrastructure",S26,https://www.impact-drones.com,Active
+182,Jcode,High performance coding agents,"Developer tools, inference & infrastructure",S26,https://jcode.sh/,Active
+183,Libra Robotics,The robot workforce for infrastructure,"Developer tools, inference & infrastructure",S26,https://www.librabots.com/,Active
+184,Luca IQ,API-first tax engine for CPA firms and developers,"Developer tools, inference & infrastructure",S26,https://lucaiq.com/,Active
+185,Markov,Expert computer-use data for frontier AI labs,"Developer tools, inference & infrastructure",S26,https://www.markovstudios.com/,Active
+186,Mentlio,Engineering Intelligence and Token Optimization for the AI-Coding Era,"Developer tools, inference & infrastructure",S26,https://mentlio.com,Active
+187,OneTriangle,"The cheapest, fastest inference cloud","Developer tools, inference & infrastructure",S26,https://onetriangle.ai/,Active
+188,OpenRelay,"Distributed, hardware-agnostic AI inference","Developer tools, inference & infrastructure",S26,https://www.openrelay.inc,Active
+189,OS3,"Affordable, intelligent humanoid robots built to deploy at scale","Developer tools, inference & infrastructure",S26,https://os3robotics.com/,Active
+190,Parasma,Replacing GPUs with human brain cells,"Developer tools, inference & infrastructure",S26,https://parasma.com,Active
+191,Prized,A cloud devbox that feels local,"Developer tools, inference & infrastructure",S26,https://prized.dev,Active
+192,Salem Robotics Inc,Deploying robots to replace workers in hazardous spaces,"Developer tools, inference & infrastructure",S26,https://salemroboticsinc.com,Active
+193,Speko,"OpenRouter for Voice AI: one API, every call on the best speech model","Developer tools, inference & infrastructure",S26,https://speko.ai/?utm_source=ycombinator&amp;utm_medium=profile,Active
+194,Synapse Semiconductor,New semiconductors that merge compute and vision,"Developer tools, inference & infrastructure",S26,https://synapsesemi.org,Active
+195,Touchmark,Market for future inference capacity,"Developer tools, inference & infrastructure",S26,https://touchmark.ai,Active
+196,"Vernius Systems, Inc.",Mass-deployable radars for air defense,"Developer tools, inference & infrastructure",S26,https://www.vernius.systems,Active
+197,Waddle Labs,"Research in agent interaction, machine learning, and systems infrastructure for LLM-controlled robotics.","Developer tools, inference & infrastructure",S26,https://www.waddlelabs.ai/,Active
+198,Zomma,"The AI BPO for financial servies, run by computer-use agents","Developer tools, inference & infrastructure",S26,https://zommalabs.com,Active
+199,Aemon,The Forward-Deployed AI Research Engineer,"Developer tools, inference & infrastructure",W26,https://aemon.ai/,Active
+200,Aurorin CAD,Claude code for Mechanical Engineers,"Developer tools, inference & infrastructure",W26,https://aurorincad.com,Active
+201,Button Computer,The tiny computer built for voice AI.,"Developer tools, inference & infrastructure",W26,https://buttoncomputer.com,Active
+202,Byteport,Global upload acceleration for 1GB-100TB files.,"Developer tools, inference & infrastructure",W26,https://byteport.com/,Active
+203,Cumulus Labs,The Fastest Multimodal Inference OS,"Developer tools, inference & infrastructure",W26,https://cumuluslabs.io,Active
+204,Didit,Infrastructure for identity and fraud.,"Developer tools, inference & infrastructure",W26,https://didit.me/,Active
+205,Grade,API for performance-based payroll,"Developer tools, inference & infrastructure",W26,https://usegrade.com,Active
+206,Khotan (formerly Pollinate),FDE as a platform for rebuilding critical operations in software.,"Developer tools, inference & infrastructure",W26,https://www.khotan.com/,Active
+207,OctaPulse,OctaPulse builds computer vision and robotics for fish farms and…,"Developer tools, inference & infrastructure",W26,https://www.tryoctapulse.com/,Active
+208,OpenSpec,Plan mode for complex features,"Developer tools, inference & infrastructure",W26,http://openspec.dev,Active
+209,Overshoot,AI Infra for real-time vision applications,"Developer tools, inference & infrastructure",W26,https://overshoot.ai,Active
+210,Quotient Labs,Use Claude Code at 47% less cost in one line of installation.,"Developer tools, inference & infrastructure",W26,https://quotientlabs.com,Active
+211,REV1,Claude Code for Mechanical Engineers,"Developer tools, inference & infrastructure",W26,https://rev1.so,Active
+212,RunAnywhere,"Fastest inference anywhere: open models on-prem, hosted or on-device","Developer tools, inference & infrastructure",W26,https://www.runanywhere.ai/,Active
+213,Scheduling Wizard,Logistics infrastructure to modernize healthcare operations,"Developer tools, inference & infrastructure",W26,https://www.schedulingwiz.com,Active
+214,shortkit,Media infra for consumer apps,"Developer tools, inference & infrastructure",W26,https://www.shortkit.dev,Active
+215,Sponge,Financial infrastructure for the agent economy,"Developer tools, inference & infrastructure",W26,https://paysponge.com/,Active
+216,Synthetic Sciences,Infrastructure for Autonomous Science,"Developer tools, inference & infrastructure",W26,https://syntheticsciences.ai/,Active
+217,Talking Computers,Real-time interaction models for voice agents,"Developer tools, inference & infrastructure",W26,https://talkingcomputers.ai,Active
+218,Traverse,"Custom models and inference, built and run for enterprises","Developer tools, inference & infrastructure",W26,https://www.traverse.so,Active
+219,Unifold,Multi-chain deposit and payment infrastructure,"Developer tools, inference & infrastructure",W26,https://unifold.io,Active
+220,ZeroSettle,Drop-in Direct Billing SDK for In-App Purchases,"Developer tools, inference & infrastructure",W26,https://zerosettle.io,Active
+221,Arbital,"The social trading app for stocks, memes, and perps","Finance, payments, insurance & audit",S26,https://www.arbital.xyz,Active
+222,Ekpa,Building Autonomous Research Agents for Trading,"Finance, payments, insurance & audit",S26,https://goekpa.com/,Active
+223,Financial Datasets,Connect your agents to the stock market,"Finance, payments, insurance & audit",S26,https://financialdatasets.ai/,Active
+224,Pacific,Mass-producing and financing micro data center incredibly quickly.,"Finance, payments, insurance & audit",S26,https://pacific.space,Active
+225,Prodigy Research,Training the world&#39;s best AI model for quantitative finance.,"Finance, payments, insurance & audit",S26,https://prodigy.markets,Active
+226,Qlo,Legora for commercial insurance carriers,"Finance, payments, insurance & audit",S26,https://www.getqlo.com/,Active
+227,Rational,First Zero-human Accounting Firm,"Finance, payments, insurance & audit",S26,https://rational.to,Active
+228,Spectre Intelligence,We are a multi-strategy trading firm that trains AI traders.,"Finance, payments, insurance & audit",S26,https://www.spectreintelligence.ai,Active
+229,tash,The S&amp;P of Trading Cards,"Finance, payments, insurance & audit",S26,https://www.tradetash.com,Active
+230,Verdict Machine,AI cybersecurity for financial institutions&#39; digital assets,"Finance, payments, insurance & audit",S26,https://verdictmachine.com,Active
+231,Alt-X,Building the best venue for private markets exposure.,"Finance, payments, insurance & audit",W26,https://alt-x.co,Active
+232,Axis,An AI Copilot for Trading Desks,"Finance, payments, insurance & audit",W26,https://axisanalysis.com,Active
+233,Balance,Full-Stack AI Accounting,"Finance, payments, insurance & audit",W26,https://getbalance.ai,Active
+234,Cardinal,Revenue Agents for GTM teams,"Finance, payments, insurance & audit",W26,https://trycardinal.com,Active
+235,End Close,AI powered reconciliation for high-volume payments companies,"Finance, payments, insurance & audit",W26,https://endclose.com,Active
+236,InventoryQuant,We automate the inventory process in insurance,"Finance, payments, insurance & audit",W26,https://www.inventoryquant.com,Active
+237,Kita,Underwrite borrowers around the world in minutes,"Finance, payments, insurance & audit",W26,https://www.kita.ai/,Active
+238,Maven,Payments for Conversational Agents,"Finance, payments, insurance & audit",W26,https://trymaven.com,Active
+239,Maywood,The first finance-compliant proactive AI that runs 24/7,"Finance, payments, insurance & audit",W26,https://maywoodai.com/,Active
+240,MouseCat,AI to fight financial crime,"Finance, payments, insurance & audit",W26,https://www.mousecat.ai,Active
+241,Oxus,AI-powered automation for internal audit workflows,"Finance, payments, insurance & audit",W26,https://oxus-ai.com/,Active
+242,Palus Finance,Your startup&#39;s financial advisor,"Finance, payments, insurance & audit",W26,https://palus.finance,Active
+243,Proximitty,AI operating system for commercial loans,"Finance, payments, insurance & audit",W26,https://proximitty.ai,Active
+244,Sequence Markets,"Low-latency execution across crypto, prediction, and tokenized assets","Finance, payments, insurance & audit",W26,https://sequencemkts.com/,Active
+245,SpotPay,Stablecoin Global Bank Account,"Finance, payments, insurance & audit",W26,https://www.spotpay.ai/,Active
+246,Travo,"Comps, zoning, and market intelligence powered by AI. Get accurate real estate data in seconds.","Finance, payments, insurance & audit",W26,https://www.travoai.com/,Active
+247,Valence,Unified prediction markets trading platform,"Finance, payments, insurance & audit",W26,https://valence.trade,Active
+248,Valgo,Insurance risk layer for physical AI,"Finance, payments, insurance & audit",W26,https://valgo.ai,Active
+249,Verdex,AI Verification for Insurance,"Finance, payments, insurance & audit",W26,https://www.verdexai.com/,Active
+250,"Applied Electrodynamics, Inc.",A new kind of camera that can see through walls.,"Robotics, hardware & physical AI",S26,https://www.ae-dyn.com/,Active
+251,Assemble,Autonomous IT Delivery,"Robotics, hardware & physical AI",S26,https://www.assemble.ai/,Active
+252,Belvedir,The autonomous AI model factory,"Robotics, hardware & physical AI",S26,https://belvedir.ai/,Active
+253,Cosmic Robotics,Autonomous construction on Earth and beyond,"Robotics, hardware & physical AI",S26,https://www.cosmicrobotics.com/,Active
+254,Earendil Robotics,Drone swarm defence at a small-unit level,"Robotics, hardware & physical AI",S26,https://earendil.io,Active
+255,Ethos Space Resources,"We make silicon on the Moon, to power everything in space.","Robotics, hardware & physical AI",S26,https://ethos-space.com,Active
+256,Greypoint Industries,Building drone swarms that hunt hidden enemies.,"Robotics, hardware & physical AI",S26,https://greypointindustries.com/,Active
+257,Grip,Robots for waste manipulation,"Robotics, hardware & physical AI",S26,https://www.griprobotics.ai,Active
+258,hardware intelligence,AI tools for the chips your AI runs on,"Robotics, hardware & physical AI",S26,https://hardwareintelligence.ai,Active
+259,Hilstart,Autonomous Hardware Testing,"Robotics, hardware & physical AI",S26,https://hilstart.io/,Active
+260,Kara,Making Diamond Semiconductors,"Robotics, hardware & physical AI",S26,https://karalabs.ai/,Active
+261,Manifold,Drop-in robotic labor that works on Day 1,"Robotics, hardware & physical AI",S26,https://www.manifoldindustries.ai/,Active
+262,Marble,The autonomous back-of-house for restaurants.,"Robotics, hardware & physical AI",S26,https://joinmarble.ai/,Active
+263,Mass Magnetics,USA-made magnetics for robotics and defense.,"Robotics, hardware & physical AI",S26,https://massmagnetics.com/,Active
+264,Meteoric,Drones that clear clouds over solar farms and weaken hurricanes,"Robotics, hardware & physical AI",S26,https://meteoric.earth/,Active
+265,Mireye,Search Engine for the Physical World,"Robotics, hardware & physical AI",S26,https://www.mireye.com/,Active
+266,Most Robotic,Research lab building the most robotic household in the world,"Robotics, hardware & physical AI",S26,https://mostrobotic.com/,Active
+267,Moving Atoms,Virtual Reality for Training Robots,"Robotics, hardware & physical AI",S26,https://movingatoms.ai/,Active
+268,NebuSec,Autonomous AI defense system for cyber attack,"Robotics, hardware & physical AI",S26,https://nebusec.ai,Active
+269,Neuromorphic,Building robots to automate wetlabs,"Robotics, hardware & physical AI",S26,https://www.neuromorphic.vision/,Active
+270,Nori,"The most capable American-made humanoid robot for $1,688","Robotics, hardware & physical AI",S26,http://norirobotics.com,Active
+271,OpenVector,AI that turns any camera to an autonomous worker with real-time vision,"Robotics, hardware & physical AI",S26,https://openvector.com,Active
+272,Palisade,AI that finds and fixes OS-level vulnerabilities across device fleets,"Robotics, hardware & physical AI",S26,https://palisade-ai.com/,Active
+273,Praxis Robotics,Turns real businesses into robotics data vendors,"Robotics, hardware & physical AI",S26,https://www.praxisrobotics.io,Active
+274,Proprio Robotics,Robots to maintain and assemble data centers,"Robotics, hardware & physical AI",S26,https://www.propriorobotics.com/,Active
+275,Shiraz AI,Robots that learn on the job,"Robotics, hardware & physical AI",S26,https://shiraz.ai,Active
+276,Stoa,The market behind AI hardware.,"Robotics, hardware & physical AI",S26,https://www.stoaexchange.com,Active
+277,SubVysion,Autonomous rovers to make the ‘Google Maps’ of underground utilities,"Robotics, hardware & physical AI",S26,https://subvysion.com,Active
+278,Tensr,Robotic factories that build robots,"Robotics, hardware & physical AI",S26,https://tensr.com/,Active
+279,Torus,Legora for physical engineering firms,"Robotics, hardware & physical AI",S26,https://www.usetorus.com,Active
+280,Trident,Autonomous offensive security agents. The best defense is offense,"Robotics, hardware & physical AI",S26,https://tridentsecurity.io/,Active
+281,Asimov,Real-world human movement data for humanoid robots,"Robotics, hardware & physical AI",W26,https://tryasimov.ai/,Active
+282,Brumby,Robot Cowboys that Herd Cattle with AI Drones,"Robotics, hardware & physical AI",W26,https://brumby.com,Active
+283,Fort,Strength Tracking Wearable,"Robotics, hardware & physical AI",W26,https://fort.cx,Active
+284,General Astronautics,Superintelligent space Robots,"Robotics, hardware & physical AI",W26,https://generalastro.com/,Active
+285,Hlabs,US-Made Parts for Robots,"Robotics, hardware & physical AI",W26,https://www.hlaboratories.com,Active
+286,Laurence,Quantitative research for autonomous e-commerce growth,"Robotics, hardware & physical AI",W26,https://laurence.com,Active
+287,Milliray,Technology to detect and track small drones,"Robotics, hardware & physical AI",W26,https://milliray.com/,Active
+288,Origami Robotics,Manipulate Anything Robot,"Robotics, hardware & physical AI",W26,https://www.origami-robotics.com,Active
+289,Remy AI,Automating dexterous tasks in warehouses with AI-powered robots,"Robotics, hardware & physical AI",W26,https://www.tryremy.ai/,Active
+290,RoboDock,Robots that run autonomous depots for autonomous fleets.,"Robotics, hardware & physical AI",W26,https://www.robodock.tech/,Active
+291,Seeing Systems,Modular AI-Commanded Drones for Defence,"Robotics, hardware & physical AI",W26,https://www.seeing-systems.com,Active
+292,Servo7,Container unloading robots for warehouses,"Robotics, hardware & physical AI",W26,https://servo7.com,Active
+293,Visibl Semiconductors,Custom silicon for power electronics,"Robotics, hardware & physical AI",W26,https://visiblsemi.com,Active
+294,Voltair,Autonomous Drones for Earth Observation,"Robotics, hardware & physical AI",W26,https://voltairlabs.com/,Active
+295,Atlas Discovery,"Foundation models of patient drug response, trained on pre-clinical and clinical data to design trials that succeed and rescue written-off drugs.","Healthcare, clinical & life sciences",S26,https://atlasdiscovery.bio,Active
+296,Dawn Industries,Automatic Diagnosis &amp; Fix for Industrial Automation Cells,"Healthcare, clinical & life sciences",S26,https://www.dawnxr.com,Active
+297,Denta,Fortune 500 Dental Benefits for Startups,"Healthcare, clinical & life sciences",S26,https://denta.com,Active
+298,Elite,Healthcare AI,"Healthcare, clinical & life sciences",S26,https://elitehq.ai/,Active
+299,Evergrove,"Instant healthcare for all, starting with work comp","Healthcare, clinical & life sciences",S26,https://www.evergrovelabs.com/,Active
+300,Frontier Computing,Frontier grows scalable biological brains as an ML training substrate,"Healthcare, clinical & life sciences",S26,https://frontier.site,Active
+301,Gamgee,Curing cancer. Starting with dogs.,"Healthcare, clinical & life sciences",S26,https://gamgee.io/,Active
+302,Gutgutgoose,We sequence your gut and build the probiotics it’s missing,"Healthcare, clinical & life sciences",S26,https://gutgutgoose.com/,Active
+303,Illume Labs,24/7 Personal Health &amp; Longevity Companion,"Healthcare, clinical & life sciences",S26,https://www.illumelabs.ai,Active
+304,Osseus,The frontier data platform for aligned health and biological AI,"Healthcare, clinical & life sciences",S26,https://osseus.ai/,Active
+305,"Prescience, Inc.",Superintelligent health insurance that keeps employees healthy,"Healthcare, clinical & life sciences",S26,https://www.getprescience.com/,Active
+306,RonanRx Inc.,Full Stack Pharmaceutical Company for Personalized Peptides and GLP-1s,"Healthcare, clinical & life sciences",S26,https://ronanrx.com/,Active
+307,TareBio,Vaccines for any cancer or infection in weeks.,"Healthcare, clinical & life sciences",S26,https://tarebio.com/,Active
+308,WonderTx,Extrapolative AI to unlock First-in-Class drugs,"Healthcare, clinical & life sciences",S26,https://wondertx.ai/,Active
+309,ClaimGlide,AI automated prior-auths for private medical practices,"Healthcare, clinical & life sciences",W26,https://claimglide.com/,Active
+310,Ditto Biosciences,Evolutionary intelligence for autoimmune disease,"Healthcare, clinical & life sciences",W26,https://www.dittobio.com/,Active
+311,Eos AI,Autonomous OS for healthcare,"Healthcare, clinical & life sciences",W26,https://www.helloeos.ai/,Active
+312,Janeen,Prior auths and benefits investigation for infusion clinics,"Healthcare, clinical & life sciences",W26,https://janeen.care,Active
+313,Mango Medical,Foundation models for planning orthopedic surgery,"Healthcare, clinical & life sciences",W26,https://mangomedical.io,Active
+314,Opalite Health,Helping Healthcare Providers Speak Any Language,"Healthcare, clinical & life sciences",W26,http://opalitehealth.com/,Active
+315,Origin,AI and Data for Cancer Therapeutics,"Healthcare, clinical & life sciences",W26,https://origin.bio/,Active
+316,Patientdesk.ai,AI front &amp; back office agent for dental practices,"Healthcare, clinical & life sciences",W26,https://patientdesk.ai/,Active
+317,Prana,An AI primary care doctor in your pocket,"Healthcare, clinical & life sciences",W26,https://pranadoc.com,Active
+318,Strand AI,Multimodal foundation models to predict uncollected patient biology,"Healthcare, clinical & life sciences",W26,https://strandai.com,Active
+319,Tepali,AI EMR for medspas &amp; wellness clinics,"Healthcare, clinical & life sciences",W26,https://tepali.com,Active
+320,Audora,Audiobooks where every character has their own voice.,"Media, gaming, education & consumer",S26,https://audora.art,Active
+321,Glen,Institutional Learning Layer for Every Agent in Your Company,"Media, gaming, education & consumer",S26,https://www.tryglen.com/,Active
+322,Grocalo,AI brain for creators that runs their social content,"Media, gaming, education & consumer",S26,https://grocalo.com/,Active
+323,Palette,The Media Engine of the AI Era,"Media, gaming, education & consumer",S26,https://palettelabs.com/,Active
+324,TryNearby,Local creators for local businesses,"Media, gaming, education & consumer",S26,https://trynearby.com,Active
+325,Wondering,Duolingo for learning anything,"Media, gaming, education & consumer",S26,https://wondering.app,Active
+326,Ashr,"Enterprise post-training, monitoring, and continual learning platform","Media, gaming, education & consumer",W26,https://ashr.io,Active
+327,Confluence Labs,AI models that learn from experience,"Media, gaming, education & consumer",W26,https://confluence.sh,Active
+328,Doomersion,Doomscroll to learn languages,"Media, gaming, education & consumer",W26,https://doomersion.com/,Active
+329,Jinba,Automate enterprise workflows through chat,"Media, gaming, education & consumer",W26,https://jinba.io,Active
+330,Martini,AI Video Production for Professionals,"Media, gaming, education & consumer",W26,https://martini.film,Active
+331,Pax Historia,The first AI-powered worldbuilding and gameplay platform,"Media, gaming, education & consumer",W26,https://www.paxhistoria.co,Active
+332,Pocket,Take Notes in the Real World,"Media, gaming, education & consumer",W26,https://heypocket.com/now,Active
+333,Shofo,The World&#39;s Largest Video Library,"Media, gaming, education & consumer",W26,https://shofo.ai/,Active
+334,Skillsync,Notion for AI chats,"Media, gaming, education & consumer",W26,https://skillsync.com,Active
+335,COACH,The AI Coach for in person sales reps.,"Sales, marketing, recruiting & GTM",S26,https://www.getcoach.com/,Active
+336,LemonLime,Fully automated GTM for small business,"Sales, marketing, recruiting & GTM",S26,https://www.lemonlime.com/,Active
+337,Nex,Grok bot for GTM &amp; Revenue teams,"Sales, marketing, recruiting & GTM",S26,https://nex.ai,Active
+338,Caretta,Realtime AI for Sales Calls,"Sales, marketing, recruiting & GTM",W26,https://www.caretta.so,Active
+339,Chasi,AI Revenue Engine for the Equipment Industry,"Sales, marketing, recruiting & GTM",W26,https://chasi.ai/,Active
+340,Corvera,The AI sales agent for CPG brands,"Sales, marketing, recruiting & GTM",W26,https://corvera.ai/,Active
+341,Menza,The AI data analyst for consumer brands,"Sales, marketing, recruiting & GTM",W26,https://menza.ai/,Active
+342,Remix,Social media content auto-generated with your existing data,"Sales, marketing, recruiting & GTM",W26,https://remix.re,Active
+343,Signals,iMessage revenue channel for DTC brands that brings customers back,"Sales, marketing, recruiting & GTM",W26,https://www.returnsignals.com,Active
+344,Vela,AI Recruiting Coordinator for Executive Search,"Sales, marketing, recruiting & GTM",W26,https://tryvela.ai,Active
+345,Veriad,AI operating system for advertising,"Sales, marketing, recruiting & GTM",W26,https://veriad.com,Active
+346,GUILD,Making Defense Manufacturing Faster and Cheaper,"Space, satellites & defence",S26,https://www.guildai.co,Active
+347,Hop Aero,Rocket cargo delivery to contested environments,"Space, satellites & defence",S26,https://hopaero.com,Active
+348,Moonshot,agents for the rest of us,"Space, satellites & defence",S26,https://moonshot.computer/,Active
+349,Whitespace,AI Operating System for Wholesale Distribution,"Space, satellites & defence",S26,https://whitespacehq.ai/,Active
+350,AxionOrbital Space,Foundation models for 24/7 Earth Observation,"Space, satellites & defence",W26,https://axionorbital.space/,Active
+351,BeeSafe AI,Frontier AI Defenses for Social Engineering Attacks,"Space, satellites & defence",W26,https://beesafe.ai/,Active
+352,Beyond Reach Labs,Space solar arrays that grow to the size of a football field in orbit,"Space, satellites & defence",W26,https://www.beyondreachlabs.com,Active
+353,Constellation Space,AI operating system for mega-scale satellite networks.,"Space, satellites & defence",W26,https://constellation.space/,Active
+354,DAIVIN!,"Tankless Dive Gear - Breath Autonomy at Sea, Land &amp; Space","Space, satellites & defence",W26,https://www.daivin.tech/,Active
+355,"Galactic Resource Utilization Space, Inc. (GRU Space)",Moon Hotel -&gt; The Intergalactic Construction Company of Earth,"Space, satellites & defence",W26,https://gru.space,Active
+356,Atomarine,Floating nuclear powered data centers at sea.,"Energy, climate & industrial",S26,https://atomarine.co,Active
+357,Derya,AI Brokers for Industrial Trade,"Energy, climate & industrial",S26,http://usederya.com,Active
+358,Maingen,Simulating Agents Running Industrial Companies,"Energy, climate & industrial",S26,https://www.maingen.com/,Active
+359,Neuron Industries,Industrial Controllers built for AI,"Energy, climate & industrial",S26,https://neuronindustries.com,Active
+360,Petrarch,Internal industrial company data for frontier labs,"Energy, climate & industrial",S26,https://petrarch.co/,Active
+361,Ultrasonium,"Metal manufacturing, faster, cheaper, and more versatile.","Energy, climate & industrial",S26,https://ultrasonium.com/,Active
+362,Condor Energy,Software for enterprise energy procurement.,"Energy, climate & industrial",W26,https://www.condor.energy,Active
+363,Terranox AI,The first AI-powered uranium discovery company,"Energy, climate & industrial",W26,https://terranox.ai,Active
+364,Voxel Energy,Energy independent data centers with solar and repurposed batteries.,"Energy, climate & industrial",W26,https://voxelenergy.com/,Active
+365,Alloovium,The company brain for construction companies,"Logistics, retail, construction & field ops",S26,https://www.alloovium.com/en,Active
+366,Axelrod,Hotels that run themselves,"Logistics, retail, construction & field ops",S26,https://axelrodlabs.com/,Active
+367,FlowManual,AI for Construction&#39;s Back Office,"Logistics, retail, construction & field ops",S26,https://flowmanual.com/,Active
+368,Rise Reforming,We turn waste gases into supply-secure chemicals,"Logistics, retail, construction & field ops",S26,https://rise-reforming.com/home,Active
+369,Shielded,We help Fortune 500 companies hedge their supply chain risk,"Logistics, retail, construction & field ops",S26,https://www.shieldedglobal.com/,Active
+370,Bidflow,AI Takeoffs for Electrical,"Logistics, retail, construction & field ops",W26,https://usebidflow.com,Active
+371,Foreman,"Keeping contractors on the job site, not behind a desk.","Logistics, retail, construction & field ops",W26,https://foreman.co,Active
+372,Haladir,Operational Intelligence for Global Logistics,"Logistics, retail, construction & field ops",W26,https://www.haladir.com/,Active
+373,Crosslayer Labs,"Protect, monitor and defend your Internet presence","Security, identity & fraud",W26,https://www.crosslayerlabs.com/,Active
+374,Lexius,AI for Corporate Security Cameras,"Security, identity & fraud",W26,https://www.lexius.ai,Active
+375,Parameter,"Security builds trust. Strengthen both, all on one platform.","Security, identity & fraud",W26,https://parameter.ai?utm_source=ycombinator&amp;utm_medium=referral&amp;utm_campaign=parameter-profile,Active
+376,Tarifflo Inc.,Supply chain compliance and cost savings,"Legal, compliance & government",S26,https://www.tarifflo.com,Active
+377,General Legal,Elite AI law firm for high growth companies,"Legal, compliance & government",W26,https://general.legal,Active
+378,Payna,AI Licensing Agent for Regulated Industries,"Legal, compliance & government",W26,https://payna.com/,Active
+379,Wayco,AI operator for medlegal cases,"Legal, compliance & government",W26,https://wayco.ai,Active
+380,AutoSitu,The AI operating system for the built world,"Real estate, property & built world",W26,https://autositu.com/,Active
+381,Capto,Build something the government wants,Other / general,S26,https://gocapto.com/,Active
+382,Conifer,Least cost routing system to reduce 70%+ token spend,Other / general,S26,https://www.conifer.build,Active
+383,CueBench,RL post-training for science reasoning and performance engineering,Other / general,S26,https://cuebench.dev,Active
+384,Dream,Using VLMs to Catch Damage,Other / general,S26,https://www.pingdream.com/,Active
+385,Edgerun,Military exoskeletons,Other / general,S26,https://edgerun.com,Active
+386,Ekho Labs,World Model for Freight,Other / general,S26,https://ekholabs.com/,Active
+387,Executor,The open source tool gateway,Other / general,S26,https://executor.sh,Active
+388,Exosat,"Building a neutral, sovereign alternative to Starlink",Other / general,S26,https://www.exosat.com,Active
+389,General Context Labs,Building Products and Datasets for Frontier Models,Other / general,S26,https://generalcontextlabs.com,Active
+390,GitCafe,The Git forge for the next hundred billion commits,Other / general,S26,,Active
+391,HERA,We make sure every factory in the world builds without mistakes.,Other / general,S26,https://www.manufacturingintelligence.org,Active
+392,LATO,Predict how market participants behave,Other / general,S26,https://www.latolabs.io/,Active
+393,Lumeria,Oura Ring for Skin,Other / general,S26,https://lumeria.skin,Active
+394,Mochi,Watch and create anime,Other / general,S26,https://www.mochi.tv/,Active
+395,Molagri,Resistance free pesticides.,Other / general,S26,https://molagri.com,Active
+396,Olam Labs,Crafting simulations for frontier lab model training,Other / general,S26,https://olamlabs.ai,Active
+397,Omanta,A research lab for one,Other / general,S26,https://omanta.com/,Active
+398,Pennant,The World Model for Corporate Governance,Other / general,S26,https://www.getpennant.ai,Active
+399,PokerClubHub,Host a Poker Club and Make Money,Other / general,S26,https://www.pokerclubhub.com,Active
+400,Poth Labs,The customer brain that connects data to explain customer behavior,Other / general,S26,https://pothlabs.com,Active
+401,Rasyn,"Making chemicals 100,000x faster",Other / general,S26,https://www.rasyn.ai/,Active
+402,Riften,Earned intelligence for every company,Other / general,S26,https://riften.ai,Active
+403,Rindler,The IDE for Tokenmaxxers,Other / general,S26,https://maxxwell.dev,Active
+404,Skymerse,Autopilot for Flight Operations,Other / general,S26,https://skymerse.com,Active
+405,Studio,Accurately simulate market response at scale,Other / general,S26,https://trystudio.ai,Active
+406,Approxima,Your software should build itself.,Other / general,W26,https://approxima.ai,Active
+407,Autumn,The people-intelligence company.,Other / general,W26,https://autumn.ai,Active
+408,Booko,Dynamically pricing the whole economy.,Other / general,W26,https://booko.com,Active
+409,Bubble Lab,Turn gatherings into lasting relationships.,Other / general,W26,https://bubblelab.ai/,Active
+410,Cajal,Scaling formal verification to accelerate scientific discovery,Other / general,W26,https://caj.al/,Active
+411,Captain,Self-tuning search for products and files,Other / general,W26,https://captain.dev,Active
+412,CatchBack Cards,The most thrilling way to create and rip digital collectible packs,Other / general,W26,https://catchbackcards.com,Active
+413,Forum,The first exchange to trade on attention.,Other / general,W26,https://www.forum.market/,Active
+414,Instinct,Trade with superhuman instinct,Other / general,W26,https://instinct.xyz,Active
+415,Mantis,Digital Twins of humans,Other / general,W26,https://mantisbiotech.com/,Active
+416,Mirabelle,Your own chef at home,Other / general,W26,https://meetmirabelle.com,Active
+417,Ndea,Building AGI that can innovate.,Other / general,W26,https://ndea.com,Active
+418,o11,OpenRouter wallet for paid goods and services,Other / general,W26,https://o11.ai,Active
+419,Ossus,Intelligence for cultural institutions,Other / general,W26,https://www.ossus.com,Active
+420,Polymorph,Building secure polymorphic apps,Other / general,W26,https://usepolymorph.com/,Active
+421,Revion,Intelligence for Automotive Operations,Other / general,W26,https://revion.inc,Active
+422,Sparkles,Make everyone on your team an engineer,Other / general,W26,https://sparkles.dev,Active
+423,Standard Physics,Fast Physics Simulations for Rapid Design and Real Time Control,Other / general,W26,https://standardphysics.com/,Active
+424,Zymbly,The decision-support layer for aviation ops teams to know what to do…,Other / general,W26,https://www.zymbly.com,Active
