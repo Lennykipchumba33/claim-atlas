@@ -251,8 +251,6 @@ def test_the_check_command_fails_when_the_report_is_stale(monkeypatch, tmp_path,
     from atlas import cli
 
     monkeypatch.setattr(cli, "REPORT", stale)
-    # The message names the file relative to the repo; a temp path is not inside it.
-    monkeypatch.setattr(Path, "relative_to", lambda self, other: self.name)
     assert main(["report", "--check"]) == 1
     assert "out of date" in capsys.readouterr().out
 

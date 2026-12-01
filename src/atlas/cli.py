@@ -29,16 +29,17 @@ def _report(args) -> int:
     text = markdown(atlas)
     if args.check:
         current = REPORT.read_text(encoding="utf-8") if REPORT.exists() else ""
+        # The report path may be monkeypatched in tests, so it is never assumed to
+        # be inside the repository when it is printed.
         if current != text:
-            print(f"{REPORT.relative_to(ROOT)} is out of date; run "
-                  "`python -m atlas.cli report --write`")
+            print(f"{REPORT.name} is out of date; run `python -m atlas.cli report --write`")
             return 1
-        print(f"{REPORT.relative_to(ROOT)} matches a fresh run")
+        print(f"{REPORT.name} matches a fresh run")
         return 0
     if args.write:
         REPORT.parent.mkdir(parents=True, exist_ok=True)
         REPORT.write_text(text, encoding="utf-8")
-        print(f"written to {REPORT.relative_to(ROOT)}")
+        print(f"written to {REPORT}")
         return 0
     print(text)
     return 0
