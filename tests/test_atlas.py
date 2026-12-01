@@ -127,7 +127,8 @@ def test_co_occurrence_counts_each_pair_once_per_company():
     pairs = {(a, b): n for a, b, n in co_occurrence(classify(companies, families), families)}
     assert pairs[("agents", "infrastructure")] == 2
     raw = counts(classify(companies, families), families)
-    assert raw["agents"] == 2 and raw["infrastructure"] == 2
+    assert raw["agents"] == 2
+    assert raw["infrastructure"] == 2
 
 
 # --- the statistics ----------------------------------------------------------
