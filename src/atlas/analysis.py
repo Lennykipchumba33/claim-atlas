@@ -160,7 +160,7 @@ def _batch_tests(classified, families, seed: int) -> list[BatchTest]:
                       sum(in_a) / len(in_a) - sum(in_b) / len(in_b), p, False)
         )
     keep = benjamini_hochberg([t.p_value for t in tests])
-    for test, flag in zip(tests, keep):
+    for test, flag in zip(tests, keep, strict=True):
         test.significant = flag
     tests.sort(key=lambda t: (t.p_value, t.key))
     return tests
