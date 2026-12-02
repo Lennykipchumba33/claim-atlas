@@ -89,7 +89,13 @@ def share_ci(
         raise ValueError("confidence must be between 0 and 1")
     rng = random.Random(seed)
     p = successes / total
-    estimates = sorted(rng.binomialvariate(total, p) / total for _ in range(n_resamples))
+    # `random.binomialvariate` is 3.12+, and this package supports 3.10. Counting
+    # Bernoulli draws is the same distribution and works everywhere, at a cost of a
+    # few milliseconds per interval.
+    estimates = sorted(
+        sum(1 for _ in range(total) if rng.random() < p) / total
+        for _ in range(n_resamples)
+    )
     alpha = (1 - confidence) / 2
     low = estimates[max(0, int(alpha * n_resamples) - 1)]
     high = estimates[min(n_resamples - 1, int((1 - alpha) * n_resamples))]
